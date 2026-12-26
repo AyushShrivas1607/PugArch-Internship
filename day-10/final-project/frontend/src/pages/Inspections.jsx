@@ -181,9 +181,9 @@ function Inspections() {
                 <input
                   type="number"
                   name="cleanliness"
-                  min="0"
+                  min="1"
                   max="10"
-                  step="0.1"
+                  step="1"
                   value={form.cleanliness}
                   onChange={handleChange}
                   required
@@ -195,9 +195,9 @@ function Inspections() {
                 <input
                   type="number"
                   name="odor"
-                  min="0"
+                  min="1"
                   max="10"
-                  step="0.1"
+                  step="1"
                   value={form.odor}
                   onChange={handleChange}
                   required
